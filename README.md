@@ -77,5 +77,4 @@ features.email.enabled=true  # or false
 - Automatic logging with AOP aspects
 
 ## 👨‍💻 Author
-
-[Your Name] - Learning Spring Boot
+Kyo - Learning Spring Boot
