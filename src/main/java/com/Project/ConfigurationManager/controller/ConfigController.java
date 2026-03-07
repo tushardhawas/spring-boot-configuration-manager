@@ -28,6 +28,9 @@ public class ConfigController {
         info.put("Name" ,appname);
         info.put("Version" ,version);
         info.put("Description" ,description);
+        info.put("URL" ,obj.getUrl());
+        info.put("Username" ,obj.getUsername());
+        info.put("Environment" ,obj.getEnvironment());
 return info;
     }
 }

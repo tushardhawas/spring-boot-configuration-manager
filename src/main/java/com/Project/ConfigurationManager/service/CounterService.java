@@ -4,7 +4,7 @@ import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
 @Component
-@Scope("Prototype")
+@Scope("prototype")
 public class CounterService {
 
     private int count = 0;
